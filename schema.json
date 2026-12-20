@@ -1,0 +1,26 @@
+cat << 'EOF' > schema.json
+{
+  "document_type": "invoice | receipt | statement | other",
+  "vendor_name": null,
+  "document_number": null,
+  "issue_date": null,
+  "currency": null,
+  "line_items": [
+    {
+      "description": null,
+      "quantity": null,
+      "unit_price": null,
+      "amount": null
+    }
+  ],
+  "subtotal": null,
+  "tax_amount": null,
+  "total_amount": null,
+  "validation": {
+    "line_items_sum_matches_subtotal": null,
+    "subtotal_plus_tax_matches_total": null,
+    "needs_review": true,
+    "review_reasons": []
+  }
+}
+EOF
