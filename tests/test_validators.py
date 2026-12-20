@@ -81,8 +81,7 @@ def test_missing_fields_flag_review_and_skip_unverifiable_math() -> None:
         currency=None,
         line_items=[],
         subtotal=None,
-        tax_amount=None,
-        total_amount=None,
+        
     )
     result = validate_document(doc)
 
