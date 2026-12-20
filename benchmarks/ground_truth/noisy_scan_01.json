@@ -1,0 +1,30 @@
+{
+  "document_type": "receipt",
+  "vendor_name": "Metro Hardware & Tools",
+  "document_number": "RCPT-8038",
+  "issue_date": "2026-11-28",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Steel Bolt Pack M8",
+      "quantity": 5.0,
+      "unit_price": 8.08,
+      "amount": 40.4
+    },
+    {
+      "description": "Torque Wrench 3/8 in",
+      "quantity": 1.0,
+      "unit_price": 108.5,
+      "amount": 108.5
+    },
+    {
+      "description": "Safety Gloves Pair",
+      "quantity": 3.0,
+      "unit_price": 6.3,
+      "amount": 18.9
+    }
+  ],
+  "subtotal": 167.8,
+  "tax_amount": 13.42,
+  "total_amount": 181.22
+}

@@ -1,0 +1,30 @@
+{
+  "document_type": "invoice",
+  "vendor_name": "Northwind Office Supplies",
+  "document_number": "INV-2048",
+  "issue_date": "2026-12-01",
+  "currency": "USD",
+  "line_items": [
+    {
+      "description": "Ergonomic Keyboard",
+      "quantity": 2.0,
+      "unit_price": 45.0,
+      "amount": 90.0
+    },
+    {
+      "description": "USB-C Docking Station",
+      "quantity": 1.0,
+      "unit_price": 120.0,
+      "amount": 120.0
+    },
+    {
+      "description": "Monitor Stand",
+      "quantity": 3.0,
+      "unit_price": 25.0,
+      "amount": 75.0
+    }
+  ],
+  "subtotal": 285.0,
+  "tax_amount": 28.5,
+  "total_amount": 313.5
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "sample_file": "samples/clean_invoice_01.png",
+    "ground_truth": "benchmarks/ground_truth/clean_invoice_01.json",
+    "category": "clean_scan",
+    "description": "Clean single-column invoice PNG with monospace table alignment."
+  },
+  {
+    "sample_file": "samples/clean_invoice_02.pdf",
+    "ground_truth": "benchmarks/ground_truth/clean_invoice_02.json",
+    "category": "clean_pdf",
+    "description": "Clean digital vector PDF rendered at 200 DPI via PyMuPDF."
+  },
+  {
+    "sample_file": "samples/noisy_scan_01.png",
+    "ground_truth": "benchmarks/ground_truth/noisy_scan_01.json",
+    "category": "noisy_scan",
+    "description": "Low-contrast, blurred, 3.2-degree skewed receipt with speckle noise and tricky digits (8/0/3)."
+  },
+  {
+    "sample_file": "samples/multicolumn_statement_01.png",
+    "ground_truth": "benchmarks/ground_truth/multicolumn_statement_01.json",
+    "category": "multicolumn",
+    "description": "Two-column header/footer boxes with bordered table and wrapped multi-line descriptions."
+  },
+  {
+    "sample_file": "samples/rotated_receipt_01.jpg",
+    "ground_truth": "benchmarks/ground_truth/rotated_receipt_01.json",
+    "category": "orientation_exif",
+    "description": "Receipt JPEG stored rotated with EXIF orientation tag 6 to verify orientation normalization."
+  }
+]

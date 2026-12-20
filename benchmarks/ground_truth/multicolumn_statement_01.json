@@ -1,0 +1,30 @@
+{
+  "document_type": "statement",
+  "vendor_name": "Vertex Logistics Pvt Ltd",
+  "document_number": "STMT-4410",
+  "issue_date": "2026-12-15",
+  "currency": "INR",
+  "line_items": [
+    {
+      "description": "Cold-chain freight Delhi to Mumbai Hub",
+      "quantity": 2.0,
+      "unit_price": 1500.0,
+      "amount": 3000.0
+    },
+    {
+      "description": "Pallet wrapping service",
+      "quantity": 4.0,
+      "unit_price": 250.0,
+      "amount": 1000.0
+    },
+    {
+      "description": "Bonded warehouse storage (Zone B, 14 days)",
+      "quantity": 1.0,
+      "unit_price": 800.0,
+      "amount": 800.0
+    }
+  ],
+  "subtotal": 4800.0,
+  "tax_amount": 864.0,
+  "total_amount": 5664.0
+}

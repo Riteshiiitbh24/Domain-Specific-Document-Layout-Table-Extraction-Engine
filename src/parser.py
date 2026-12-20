@@ -23,10 +23,14 @@ _GENERIC_NUM = r"\d+(?:,\d{3})*(?:\.\d+)?"
 
 _DOC_NUMBER_PATTERNS = [
     re.compile(
-        r"\b(?:invoice|inv|receipt|statement|document|doc|order)\s*(?:no\.?|number|#|:)\s*([A-Z0-9][A-Z0-9\-/]{2,})",
+        r"\b(?:invoice|inv|receipt|statement|document|doc|order)\s*(?:no\.?|number|#)\s*:?\s*([A-Z0-9][A-Z0-9\-/]{2,})",
         re.IGNORECASE,
     ),
-    re.compile(r"\b(?:INV|RCPT|STMT|DOC)[-#]?\s*(\d{3,}[A-Z0-9\-]*)", re.IGNORECASE),
+    re.compile(
+        r"\b(?:invoice|inv|receipt|statement|document|doc|order)\s*:\s*([A-Z0-9][A-Z0-9\-/]{2,})",
+        re.IGNORECASE,
+    ),
+    re.compile(r"\b((?:INV|RCPT|STMT|DOC)[-#]?\d{3,}[A-Z0-9\-]*)\b", re.IGNORECASE),
 ]
 
 _LABELED_DATE_RE = re.compile(
